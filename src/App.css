@@ -1,0 +1,113 @@
+/* src/App.css */
+
+.card {
+  background-color: #2f2f2f;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 5px solid #61dafbaa; /* React yeşili vurgu */
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #61dafbaa; /* React yeşili */
+  border-bottom: 1px solid #444;
+  padding-bottom: 0.5rem;
+}
+
+/* Görev 1: Sayaç Stili */
+.counter-display {
+  font-size: 2em;
+  font-weight: bold;
+  color: #74f7c6;
+  margin: 0.5rem 0 1rem 0;
+}
+
+button {
+  background-color: #61dafbaa;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 4px;
+  padding: 0.75em 1.2em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1em;
+  margin-right: 0.5rem; /* Butonlar yan yana gelirse aralık bırakır */
+}
+
+button:hover {
+  background-color: #74f7c6;
+}
+
+
+.status-display {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0.5rem 0 1rem 0;
+}
+
+/* Görev 2: Koşullu Buton Stilleri */
+.button-on {
+  background-color: #28a745; /* Yeşil */
+  color: white;
+}
+.button-on:hover {
+  background-color: #34c759;
+}
+
+.button-off {
+  background-color: #6c757d; /* Gri */
+  color: white;
+}
+.button-off:hover {
+  background-color: #8e9a9d;
+}
+
+
+.card ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-top: 1rem;
+}
+
+.card li {
+  padding: 4px 0;
+  color: #ddd;
+}
+
+/* src/App.css (en sona ekle) */
+
+/* Görev 4: Input Stili */
+.form-input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background-color: #1a1a1a;
+  color: white;
+  font-size: 1em;
+  /* Kutu modelini düzeltir, padding'in genişliği etkilememesini sağlar */
+  box-sizing: border-box; 
+}
+
+/* Görev 4: Input Ekranı Stili */
+.input-display {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #1a1a1a;
+  padding: 0.5rem;
+  border-radius: 4px;
+  color: #74f7c6;
+  min-height: 1.2em; /* Boşken kapanmasın diye */
+}
+
+
+.form-inline {
+  display: flex;
+  gap: 0.5rem;
+}
+.form-inline .form-input {
+  flex: 1; /* Input'un mevcut alanı doldurmasını sağla */
+  margin-bottom: 0;
+}
